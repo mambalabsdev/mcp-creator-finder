@@ -1,0 +1,25 @@
+{
+  "name": "mcp-creator-finder",
+  "version": "1.2.1",
+  "description": "MCP server for the Mamba Labs Influencer Finder actor on Apify. Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.",
+  "mcpServers": {
+    "mcp-creator-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-creator-finder"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
