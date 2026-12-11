@@ -224,6 +224,7 @@ server.registerTool(
     batch_size: z.number().int().optional().describe("Rows fetched at once. Leave empty for the measured per platform default; the measurement is in the README. Higher is faster and, above the measured point, loses rows."),
     keyword_time_budget_secs: z.number().int().min(10).max(600).optional().describe("Wall time allowed for each keyword on each platform, in seconds. A search page that hangs is given up at the budget, and the run starts no new keyword when its own timeout is closer than one budget, so a full niche set finishes as a SUCCEEDED run instead of timing out. 10 to 600. Default: 60."),
     country: z.enum(["any", "US", "GB", "CA", "AU", "IE", "NZ", "DE", "FR", "NL", "SE"]).optional().describe("Runs every search engine query from this country with the matching Google country setting, so results lean to creators there. any rotates the exit country. Default: \"any\"."),
+    add_tier_and_rank: z.boolean().optional().describe("Fill follower_tier (nano under 10,000, micro to 99,999, mid to 499,999, macro to 999,999, mega 1,000,000 and up) and search_rank (position in that keyword's results on that platform, 1 first) on every row. Default: false."),
     // Shared pool toggle (wo-influencer-newsletter-agency-pool-exchange-2026-09-22, Track 4).
     // The actor input field is Track 3's; this mirror exists so an MCP caller can turn the
     // contribution off. Do not publish this wrapper before the actor build that carries the

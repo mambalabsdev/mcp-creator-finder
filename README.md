@@ -50,6 +50,7 @@ Find influencers by keyword or niche across seven creator platforms, with follow
 | `batch_size` | integer | no | Rows fetched at once. Leave empty for the measured per platform default; the measurement is in the README. Higher is faster and, above the measured point, loses rows. |
 | `keyword_time_budget_secs` | integer | no | Wall time allowed for each keyword on each platform, in seconds. A hung search page is given up at the budget, so a full niche set finishes as a SUCCEEDED run. 10 to 600. Default `60`. |
 | `country` | string | no | Runs the search engine queries from this country so results lean to creators there: `any`, `US`, `GB`, `CA`, `AU`, `IE`, `NZ`, `DE`, `FR`, `NL`, or `SE`. `any` rotates the exit country. Default `"any"`. |
+| `add_tier_and_rank` | boolean | no | Fill follower_tier (nano under 10,000, micro to 99,999, mid to 499,999, macro to 999,999, mega 1,000,000 and up) and search_rank (position in that keyword's results on that platform, 1 first) on every row. Default `false`. |
 | `contribute_to_shared_pool` | boolean | no | On by default. Contributes the public records this run finds to a shared creator and agency pool that all users of this actor read from. Only public data already in the returned rows is sent, and a contribution is not charged. Set false to read the pool and write nothing. Default `true`. |
 | `max_charge_usd` | number | no | Optional cost cap in USD for this run. The actor stops before an item that could take its charges past this amount. Omit to rely on the maximum cost per run set in Apify. |
 
