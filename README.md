@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Influencer Search Across TikTok, Instagram and YouTube](https://apify.com/mambalabs/creator-finder) actor on Apify.
 
+![Influencer Search Across TikTok, Instagram and YouTube output sample](docs/screenshots/creator-finder.png)
+
 Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.
 
 ## Install
