@@ -1,7 +1,7 @@
 {
   "name": "mamba-creator-finder",
   "displayName": "Influencer Finder",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "description": "Find influencers by keyword or niche across seven creator platforms, with follower counts.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-creator-finder@1.2.1"
+        "@mambalabsdev/mcp-creator-finder@1.2.3"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
